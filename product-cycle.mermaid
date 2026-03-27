@@ -1,0 +1,29 @@
+%%{init: {'theme': 'neutral'}}%%
+graph LR
+    Market["Market<br/><i>Users & Needs</i>"]
+    Personas["Personas<br/><i>Roles, Goals, Context</i>"]
+    Stories["User Stories<br/><i>Acceptance Criteria</i>"]
+    Concepts["Concept Inventory<br/><i>Domain Nouns</i>"]
+    DataModel["Data Model<br/><i>Entities & Relationships</i>"]
+    Backlog["Backlog<br/><i>Prioritized Work</i>"]
+    Software["Working Software<br/><i>Tested & Deployed</i>"]
+    Analytics["Analytics<br/><i>Observed Behavior</i>"]
+
+    Market --> Personas
+    Personas --> Stories
+    Stories --> Concepts
+    Concepts --> DataModel
+    Stories --> Backlog
+    DataModel --> Backlog
+    Backlog --> Software
+    Software --> Analytics
+    Analytics --> Market
+
+    style Market fill:#f7fee7,stroke:#65a30d
+    style Personas fill:#fff,stroke:#d9f99d
+    style Stories fill:#fff,stroke:#d9f99d
+    style Concepts fill:#fff,stroke:#d9f99d
+    style DataModel fill:#fff,stroke:#d9f99d
+    style Backlog fill:#ecfccb,stroke:#65a30d,stroke-width:2px
+    style Software fill:#fff,stroke:#d9f99d
+    style Analytics fill:#f7fee7,stroke:#65a30d
