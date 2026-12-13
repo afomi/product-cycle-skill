@@ -109,7 +109,6 @@ The skill looks for artifacts in the project root or a `product-cycle/` director
 ## Learn more
 
 - [The Product Cycle](https://productcycle.org/?utm_source=github&utm_medium=referral) — full framework documentation
-- [GitHub: product-cycle](https://github.com/afomi/product-cycle) — source for the framework site
 
 ## License
 
