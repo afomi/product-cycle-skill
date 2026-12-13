@@ -1,6 +1,6 @@
 # Product Cycle Skill
 
-A reusable LLM skill that coaches your team through the **Product Cycle** — a framework for assimilating market information (users and their needs) into working software through structured, connected design artifacts. Works with Claude Code, OpenClaw, and other LLM coding tools that support custom commands.
+A reusable LLM skill that coaches your team through the **[Product Cycle](https://productcycle.org)** — a framework for assimilating market information (users and their needs) into working software through structured, connected design artifacts. Works with Claude Code, OpenClaw, and other LLM coding tools that support custom commands.
 
 These artifacts — personas, user stories, concept inventories, data models, backlogs, and analytics — are common in product development. What the Product Cycle makes explicit is how they connect and form a continuous loop, bridging technical and non-technical perspectives.
 
@@ -109,7 +109,6 @@ The skill looks for artifacts in the project root or a `product-cycle/` director
 ## Learn more
 
 - [The Product Cycle](https://productcycle.org) — full framework documentation
-- [GitHub: product-cycle](https://github.com/afomi/product-cycle) — source for the framework site
 
 ## License
 
